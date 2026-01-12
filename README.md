@@ -143,6 +143,10 @@ This project demonstrates:
 GitHub: [https://github.com/abudanish007](https://github.com/abudanish007)
 
 ---
+## Screen Shots 
+<img width="1455" height="689" alt="image" src="https://github.com/user-attachments/assets/30ff4383-3f3f-47d5-b8d2-6c5d5fa692e7" />
+<img width="1401" height="892" alt="image" src="https://github.com/user-attachments/assets/0bff6c7c-e6f2-48c7-b552-ec358f003944" />
+
 
 ## 📜 License
 
